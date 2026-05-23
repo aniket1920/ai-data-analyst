@@ -1,0 +1,28 @@
+# FRONTEND
+frontend/node_modules
+frontend/dist
+
+# BACKEND
+backend/venv
+backend/__pycache__
+backend/uploads
+
+# ENV FILES
+.env
+backend/.env
+frontend/.env
+
+# PYTHON
+*.pyc
+*.pyo
+*.pyd
+
+# SYSTEM
+.DS_Store
+Thumbs.db
+
+# VSCODE
+.vscode/
+
+# LOGS
+*.log

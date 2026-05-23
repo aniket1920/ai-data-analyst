@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pandas
+python-multipart
+python-dotenv
+groq
+openpyxl
+plotly
+numpy
+scipy
