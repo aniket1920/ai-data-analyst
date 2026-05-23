@@ -28,7 +28,7 @@ function UploadSection({
       // UPLOAD DATASET
       // =========================
       const uploadResponse = await axios.post(
-        "http://127.0.0.1:8000/upload/",
+        "https://ai-data-analyst-h6d2.onrender.com/upload/",
         formData,
         {
           headers: {
@@ -51,7 +51,7 @@ function UploadSection({
       // GENERATE AI SUMMARY
       // =========================
       const aiResponse = await axios.get(
-        "http://127.0.0.1:8000/ai/summary"
+        "https://ai-data-analyst-h6d2.onrender.com/ai/summary"
       );
 
       console.log("AI SUMMARY:");

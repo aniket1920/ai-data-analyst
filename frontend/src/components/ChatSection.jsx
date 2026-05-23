@@ -45,7 +45,7 @@ function ChatSection({
       setLoading(true);
 
       const response = await axios.post(
-        "http://127.0.0.1:8000/chat/",
+        "https://ai-data-analyst-h6d2.onrender.com/chat/",
         {
           question: currentQuestion,
         }
